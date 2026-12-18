@@ -1,0 +1,7 @@
+$TTL 86400
+@ IN SOA router.tecnoarenal.lan. admin.tecnoarenal.lan. ( 1 3600 900 604800 86400 )
+@ IN NS router.tecnoarenal.lan.
+router IN A 192.168.10.1
+servidor IN A 192.168.20.2
+cliente IN A 192.168.10.10
+direccion IN A 192.168.10.11

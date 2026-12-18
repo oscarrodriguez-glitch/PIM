@@ -1,0 +1,3 @@
+# El DHCP solo reparte IPs en la red de clientes
+INTERFACESv4="enp0s8"
+INTERFACESv6=""

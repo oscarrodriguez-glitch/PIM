@@ -1,0 +1,7 @@
+options {
+    directory "/var/cache/bind";
+    # Solo pueden preguntar nuestras redes
+    allow-query { 127.0.0.1; 192.168.10.0/26; 192.168.20.0/28; };
+    # Lo que no es de la empresa se pregunta a internet
+    forwarders { 8.8.8.8; 1.1.1.1; };
+};

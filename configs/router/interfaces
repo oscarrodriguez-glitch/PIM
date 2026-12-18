@@ -1,0 +1,19 @@
+# Red de la propia maquina
+auto lo
+iface lo inet loopback
+
+# Tarjeta a internet: la IP se la da VirtualBox
+auto enp0s3
+iface enp0s3 inet dhcp
+
+# Tarjeta a la red de clientes
+auto enp0s8
+iface enp0s8 inet static
+    address 192.168.10.1
+    netmask 255.255.255.192
+
+# Tarjeta a la red de servidores
+auto enp0s9
+iface enp0s9 inet static
+    address 192.168.20.1
+    netmask 255.255.255.240
